@@ -1,0 +1,31 @@
+import React, { useState } from 'react';
+
+function ClickEvent() {
+  const [message, setMessage] = useState("Button not clicked");
+  const handleClick = () => {
+    setMessage("Button clicked!");
+  };
+  const styles = {
+     container: { textAlign: 'center', marginTop: '50px' },
+    button: {
+       padding: '10px 20px',
+      backgroundColor: '#007BFF',
+      color: 'white',
+         border: 'none',
+          borderRadius: '5px',
+       cursor: 'pointer',
+      fontSize: '16px'
+    },
+    message: { marginTop: '20px', fontSize: '18px', color: '#333' }
+  };
+  return (
+    <div style={styles.container}>
+      <button style={styles.button} onClick={handleClick}>
+        Click Me
+      </button>
+      <p style={styles.message}>{message}</p>
+    </div>
+  );
+}
+
+export default ClickEvent;
